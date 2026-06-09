@@ -1,0 +1,100 @@
+Für die Durchführung einer Strukturanalyse im Rahmen des IT-Grundschutzes (BSI) müssen die identifizierten Zielobjekte  den passenden Bausteinen aus dem BSI-Kompendium zugeordnet werden.
+
+Hier ist die Zuordnung der relevanten Bausteine für Ihre Liste:
+
+### 1. Geschäftsprozesse & Informationen
+
+Informationen selbst erhalten keinen eigenen technischen Baustein, sondern definieren den Schutzbedarf für die darauf liegenden Anwendungen und Systeme.
+
+ **GP01** | Bestellabwicklung 
+
+ | **CON.1:** Informationsmanagement |
+ 
+ 
+**I01–I04** | Bestelldaten, Kunden, Produkte 
+
+CON.2 Datenschutz, ORP.1 Organisation, ORP.2 Personal, CON.1 Informationsmanagement
+
+---
+
+### 2. Anwendungen (Applications)
+
+Hier wird zwischen internem Betrieb und externen Cloud-Diensten (SaaS) unterschieden.
+
+* 
+A01 & A02 – SaaS (Tradebyte, ChannelEngine):
+
+
+* **APP.5.1:** Cloud-Nutzung (da es sich um SaaS handelt).
+* **OPS.2.1:** Outsourcing für Kunden (da die Daten extern verarbeitet werden).
+
+
+* 
+A03 – abas ERP (intern):
+
+
+* **APP.1.4:** ERP-Systeme.
+* **APP.1.1:** Office-Produkte (falls Schnittstellen zu Excel o.ä. genutzt werden).
+
+
+
+---
+
+### 3. IT-Systeme
+
+Die Server werden nach ihrem Betriebssystem und ihrem Standort (intern/extern) klassifiziert.
+
+* 
+S01, S02 & S04 – Externe Server & Integrationsserver:
+
+
+* Diese werden primär über **APP.5.1** (Cloud) und **OPS.2.1** (Outsourcing) abgedeckt, da Sie keinen direkten Zugriff auf die Hardware/BS-Ebene haben.
+
+
+* 
+S03 – RHEL-Server (intern):
+
+
+* **SYS.1.3:** Server unter Linux und Unix.
+* **SYS.1.1:** Allgemeiner Server.
+
+
+
+---
+
+### 4. Netze & Infrastruktur
+
+Diese Bausteine bilden das Fundament für die sichere Kommunikation und den physischen Schutz.
+
+* N02 – Unternehmensnetzwerk inkl. DMZ:
+
+
+* **NET.1.1:** Netzarchitektur und -design.
+* **NET.3.2:** Firewalls.
+* **NET.1.2:** Netzmanagement.
+
+
+* 
+R01 & R02 – Serverräume:
+
+
+* **INF.2:** Rechenzentrum sowie Serverraum.
+* **INF.1:** Allgemeines Gebäude (für den baulichen Rahmen).
+
+
+
+---
+
+### Wichtige Basis-Bausteine (Systemweit)
+
+Unabhängig von den spezifischen Objekten müssen für ein vollständiges ISMS immer auch die **prozessorientierten Bausteine** (Standard-Absicherung) betrachtet werden, insbesondere:
+
+* **ISMS.1:** Sicherheitsmanagement.
+* **ORP.1:** Organisation und Personal.
+* 
+**CON.2:** Datenschutz (besonders relevant für die Kundendaten I02 ).
+
+
+* **OPS.1.1.4:** IT-Betrieb.
+
+Haben Sie für die Informationen I01 bis I04 bereits eine Schutzbedarfsfeststellung (CIA-Werte) durchgeführt, um die notwendige Absicherungstiefe für die Server zu bestimmen?

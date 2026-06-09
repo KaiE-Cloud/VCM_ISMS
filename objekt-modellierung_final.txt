@@ -1,0 +1,116 @@
+
+
+
+
+--- Übergreifende Bausteine ---
+
+
+---
+
+### 1. Geschäftsprozesse
+
+
+GP01 - Bestellabwicklung:
+
+ISMS.1 Sicherheitsmanagement
+ORP.1 Organisation
+ORP.2 Personal
+OPS.2.3 Nutzung von Outsourcing
+DER.2.1 Behandlung von Sicherheitsvorfällen
+CON.3 Datensicherungskonzept
+
+
+
+
+---
+
+### 2. Informationen
+
+
+I01–I04 - Bestelldaten, Kundendaten, Versandinformationen, Produktdetails:
+
+CON.1 Kryptokonzept
+CON.2 Datenschutz
+ORP.1 Organisation
+ORP.2 Personal
+
+
+
+
+--- Informationsverbund ---
+
+
+---
+
+### 3. Anwendungen
+
+
+A01 & A02 – SaaS (Tradebyte, ChannelEngine):
+
+OPS.2.2 Cloud-Nutzung
+OPS.2.3 Nutzung von Outsourcing
+
+
+A03 – abas ERP (intern):
+
+APP.1.1 Office-Produkte
+APP.6 Allgemeine Software
+ORP.4 Identitäts- und Berechtigungsmanagement
+SYS.1.1 Allgemeiner Server
+
+
+
+
+---
+
+### 4. IT-Systeme
+
+
+S01, S02 & S04 – Externe Server & Integrationsserver:
+
+OPS.2.2 Cloud-Nutzung
+OPS.2.3 Nutzung von Outsourcing
+
+
+S03 – RHEL-Server (intern):
+
+SYS.1.3 Server unter Linux und Unix
+SYS.1.1 Allgemeiner Server
+CON.1 Kryptokonzept
+
+
+
+
+---
+
+### 5. Netze
+
+
+N01 – Unternehmensnetzwerk inkl. DMZ:
+
+NET.1.1 Netzarchitektur und -design
+NET.1.2 Netzmanagement
+NET.3.2 Firewall
+
+
+
+
+---
+
+### 6. Infrastruktur
+
+
+R01 & R02 – Serverräume intern:
+
+INF.2 Rechenzentrum sowie Serverraum
+INF.1 Allgemeines Gebäude
+INF.6 Datenträgerarchiv
+
+
+R03-R05 Externe Objekte (Cloud / Outsourcing):
+
+OPS.2.2 Cloud-Nutzung
+OPS.2.3 Nutzung von Outsourcing
+
+
+

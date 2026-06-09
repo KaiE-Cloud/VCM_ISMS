@@ -1,0 +1,51 @@
+
+
+
+
+1. Informationen (I01–I04)
+
+I01 – Allgemeine Bestelldaten
+I02 – Kundendaten
+I03 - Versandinformationen
+I04 - Bestellte Produkte
+
+
+
+
+2. Prozess (GP01)
+
+GP01 - Bestellabwicklung
+
+
+
+
+3. Anwendungen (A01–A03)
+
+A01 – Tradebyte (SaaS)
+A02 – ChannelEngine (SaaS)
+A03 – abas (ERP, intern)
+
+
+
+
+4. IT-Systeme (S01–S04)
+
+S01 – REST-Server (Tradebyte, extern)
+S02 – REST-Server (ChannelEngine, extern)
+S03 – RHEL-Server (intern)
+S04 – Integrationsserver (extern)
+
+
+
+
+5. Netze (N01–N02)
+
+N02 – Unternehmensnetzwerk (inkl. DMZ)
+
+
+
+
+6. Infrastruktur (R01–R02)
+
+R01 – Serverraum Hauptgebäude
+R02 – Serverraum Nebengebäude

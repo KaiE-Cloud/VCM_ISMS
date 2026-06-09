@@ -1,0 +1,89 @@
+
+
+
+
+1. Informationen (I01–I04)
+
+I01 – Allgemeine Bestelldaten
+I02 – Kundendaten
+I03 - Versandinformationen
+I04 - Bestellte Produkte
+Objekt		Bausteine
+I01–I04		CON.2 Datenschutz, ORP.1 Organisation, ORP.2 Personal
+
+
+
+
+2. Prozess (GP01)
+
+GP01 - Bestellabwicklung
+Objekt		Bausteine
+GP01		ORP.1 Organisation, CON.1 Konzepte, OPS.1.1 Betrieb
+
+
+
+
+3. Anwendungen (A01–A03)
+
+A01 – Tradebyte (SaaS)
+A02 – ChannelEngine (SaaS)
+Objekt		Bausteine
+A01, A02	APP.1 Allgemeine Anwendungen, APP.4.x Webanwendungen, OPS.2.x Cloud-Nutzung, ORP.1
+
+A03 – abas (ERP, intern)
+Objekt		Bausteine
+A03			APP.1, APP.3.x ERP/Business-Anwendungen, OPS.1.1 Betrieb, ORP.1
+
+
+
+
+4. IT-Systeme (S01–S04)
+
+S01 – REST-Server (Tradebyte, extern)
+S02 – REST-Server (ChannelEngine, extern)
+Objekt		Bausteine
+S01, S02	OPS.2.x Cloud-Nutzung, APP.4.x Schnittstellen/Webservices, ORP.1
+
+S03 – RHEL-Server (intern)
+Objekt		Bausteine
+S03			SYS.1.1 Allgemeiner Server, SYS.1.3 Linux, OPS.1.1 Betrieb, ORP.1
+
+S04 – Integrationsserver (extern)
+Objekt		Bausteine
+S04			OPS.2.x Cloud/Outsourcing, APP.4.x Schnittstellen, ORP.1
+
+
+
+
+5. Netze (N01–N02)
+
+N01 – Internet
+Objekt		Bausteine
+N01			NET.1 Allgemeine Netze, NET.3.x Externe Netzanbindung, ORP.1
+
+N02 – Unternehmensnetzwerk (inkl. DMZ)
+Objekt		Bausteine
+N02			NET.1, NET.2.x Internes Netz, NET.3.x Perimeter/DMZ, OPS.1.1
+
+
+
+
+6. Infrastruktur (R01–R02)
+
+R01 – Serverraum Hauptgebäude
+R02 – Serverraum Nebengebäude
+Objekt		Bausteine
+R01, R02	INF.1 Gebäude, INF.2 Rechenzentrum/Serverraum, OPS.1.1
+
+
+
+
+7. Querschnitts-Bausteine (für alle Objekte relevant)
+
+ORP.1 Organisation
+ORP.2 Personal
+OPS.1.1 Betrieb
+CON.1 Sicherheitskonzepte
+
+
+
